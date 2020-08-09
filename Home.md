@@ -7,6 +7,9 @@ Welcome to the relay_16 wiki!
 |2|라떼챌린지: 기획|[링크](https://github.com/boostcamp-2020/relay_16/blob/master/02_guide.md)|
 
 ## Week 2 
+
+[2주차 기획서 링크]https://www.notion.so/5ca47ddc873647509aa61fbb4590b7e8
+
 |No|Desc|Link|
 |--|--|--|
 |1|프론트엔드 작업내용 정리|[링크](./Week2.-프론트엔드-작업-내용-정리)|
