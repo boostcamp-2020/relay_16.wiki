@@ -25,7 +25,8 @@ J180 전세웅
 
 * made sample code for help using sequelize in node, please check relay_16/src/sample.js
 
-
+* to test users table fetch try sending a GET request to /api/user/jk
+  > 'jk' can be substituted for any other user id
 
 
 
