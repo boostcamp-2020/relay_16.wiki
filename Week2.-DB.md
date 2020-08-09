@@ -2,7 +2,7 @@
 
 ## members
 
-전세웅
+J180 전세웅
 
 ## contents
 * db type : mysql of NCP
