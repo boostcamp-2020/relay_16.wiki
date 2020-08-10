@@ -8,7 +8,7 @@ Welcome to the relay_16 wiki!
 
 ## Week 2 
 
-[2주차 기획서 링크](https://www.notion.so/5ca47ddc873647509aa61fbb4590b7e8)
+[[Relay16-2주차] 응답하라! 그 때 우리!! 기획 정리](./[Relay16-2주차] 응답하라! 그 때 우리!! 기획 정리)
 
 |No|Desc|Link|
 |--|--|--|
