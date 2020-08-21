@@ -27,7 +27,8 @@
 
 현재 채팅방에 있는 유저 중 일부(약 10명)의 설문조사 결과를 얻어 와 자신의 설문조사 결과와 비교하고, 유사도 수치를 획득한다. 이를 통해 유사도가 높은 순서에서 낮은 순서별로 정렬된 Array를 생성하여 화면에 넘겨준다.
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/fd0f90f1-4736-4757-8960-ab0fe09745af/Untitled_Diagram.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/fd0f90f1-4736-4757-8960-ab0fe09745af/Untitled_Diagram.png)
+![image](https://user-images.githubusercontent.com/38778829/90870574-beb00500-e3d4-11ea-8349-3bc75510c4c9.png)
+
 
 ## 수정 내역
 
@@ -47,9 +48,9 @@
 
 ## 결과 화면
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f8bcb9a3-5fe1-4b8a-bfd7-f2bb2cb0d6f4/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f8bcb9a3-5fe1-4b8a-bfd7-f2bb2cb0d6f4/Untitled.png)
+![image](https://user-images.githubusercontent.com/38778829/90870193-30d41a00-e3d4-11ea-9c1a-eebbb2c82748.png)
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/154873ce-66c0-4439-b2bd-6284fc7e6980/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/154873ce-66c0-4439-b2bd-6284fc7e6980/Untitled.png)
+![image](https://user-images.githubusercontent.com/38778829/90870614-ce2f4e00-e3d4-11ea-90c1-653e30e6d80b.png)
 
 ## 시행착오
 
@@ -81,12 +82,9 @@ db에 접근하여 축적된 유저 데이터를 뽑아온 뒤, 현재 로그인
 
 - 윤현우님 편의점 Vlog
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/32ba7833-df76-4d77-b652-3db95d835e7f/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/32ba7833-df76-4d77-b652-3db95d835e7f/Untitled.png)
+![image](https://user-images.githubusercontent.com/38778829/90870846-25cdb980-e3d5-11ea-9a55-318dd20d6e7e.png)
+
 
 - 즐거운 단체 사진 🥳
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/bb2fe4a6-6f8b-4449-9768-51a5668010cc/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/bb2fe4a6-6f8b-4449-9768-51a5668010cc/Untitled.png)
-
-- ✨
-
-    ![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/ba845fe4-8d87-4587-b70e-5ae0f373de8a/thumb.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/ba845fe4-8d87-4587-b70e-5ae0f373de8a/thumb.png)
+![image](https://user-images.githubusercontent.com/38778829/90870900-3e3dd400-e3d5-11ea-814e-a960986db65d.png)
